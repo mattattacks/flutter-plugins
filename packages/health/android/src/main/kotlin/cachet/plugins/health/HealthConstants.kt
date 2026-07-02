@@ -31,6 +31,7 @@ object HealthConstants {
     const val HEIGHT = "HEIGHT"
     const val MENSTRUATION_FLOW = "MENSTRUATION_FLOW"
     const val RESPIRATORY_RATE = "RESPIRATORY_RATE"
+    const val VO2_MAX = "VO2_MAX"
     const val RESTING_HEART_RATE = "RESTING_HEART_RATE"
     const val STEPS = "STEPS"
     const val WATER = "WATER"
@@ -100,6 +101,7 @@ object HealthConstants {
         BASAL_ENERGY_BURNED to BasalMetabolicRateRecord::class,
         FLIGHTS_CLIMBED to FloorsClimbedRecord::class,
         RESPIRATORY_RATE to RespiratoryRateRecord::class,
+        VO2_MAX to Vo2MaxRecord::class,
         TOTAL_CALORIES_BURNED to TotalCaloriesBurnedRecord::class,
         MENSTRUATION_FLOW to MenstruationFlowRecord::class,
         SPEED to SpeedRecord::class,

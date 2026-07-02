@@ -114,6 +114,7 @@ enum HealthDataType {
 
   // Health Connect
   TOTAL_CALORIES_BURNED,
+  VO2_MAX,
 }
 
 /// Access types for Health Data.
@@ -224,6 +225,7 @@ const List<HealthDataType> dataTypeKeysIOS = [
   HealthDataType.UNDERWATER_DEPTH,
   HealthDataType.UV_INDEX,
   HealthDataType.TOTAL_CALORIES_BURNED,
+  HealthDataType.VO2_MAX,
 ];
 
 /// List of data types available on Android
@@ -263,6 +265,7 @@ const List<HealthDataType> dataTypeKeysAndroid = [
   HealthDataType.NUTRITION,
   HealthDataType.TOTAL_CALORIES_BURNED,
   HealthDataType.MENSTRUATION_FLOW,
+  HealthDataType.VO2_MAX,
 ];
 
 /// Maps a [HealthDataType] to a [HealthDataUnit].
@@ -384,6 +387,7 @@ const Map<HealthDataType, HealthDataUnit> dataTypeToUnit = {
 
   // Health Connect
   HealthDataType.TOTAL_CALORIES_BURNED: HealthDataUnit.KILOCALORIE,
+  HealthDataType.VO2_MAX: HealthDataUnit.MILLILITER_PER_KILOGRAM_PER_MINUTE,
 };
 
 // const PlatformTypeJsonValue = {
@@ -471,6 +475,7 @@ enum HealthDataUnit {
   MILLIGRAM_PER_DECILITER,
   MILLIMOLES_PER_LITER,
   METER_PER_SECOND,
+  MILLILITER_PER_KILOGRAM_PER_MINUTE,
   UNKNOWN_UNIT,
   NO_UNIT,
 }
